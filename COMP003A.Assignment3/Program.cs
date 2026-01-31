@@ -4,7 +4,36 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.WriteLine("=== Academic & Personal Readiness Evaluator ===");
+
+            int currentYear = DateTime.Now.Year;
+            Console.WriteLine("Current Year: " + currentYear);
+
+            Console.Write("Enter your birth year: ");
+            int birthYear = int.Parse(Console.ReadLine());
+
+            int age = currentYear - birthYear;
+            Console.WriteLine("\nCalculated Age: " + age);
+
+            string ageCategory;
+
+            if (age <  18)
+            {
+                ageCategory = "Child";
+            }
+            else if (age <= 67)
+            {
+                ageCategory = "Adult";
+            }
+            else
+            {
+                ageCategory = "Senior";
+            }
+
+            Console.WriteLine("Readiness Category: " + ageCategory + "\n");
+
+
+
         }
     }
 }
