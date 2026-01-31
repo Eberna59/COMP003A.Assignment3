@@ -33,6 +33,16 @@
             Console.WriteLine("Readiness Category: " + ageCategory + "\n");
 
 
+            Console.Write("Do you have a valid ID? (yes/no): ");
+            bool hasID = Console.ReadLine().ToLower() == "yes";
+
+            Console.Write("Have you completed orientation? (yes/no): ");
+            bool copletedOrientation = Console.ReadLine().ToLower() == "yes";
+
+            string readinessStatus;
+
+
+
 
         }
     }
