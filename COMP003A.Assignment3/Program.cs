@@ -1,4 +1,6 @@
-﻿namespace COMP003A.Assignment3
+﻿using System.Security.Cryptography.X509Certificates;
+
+namespace COMP003A.Assignment3
 {
     internal class Program
     {
@@ -42,6 +44,55 @@
             string readinessStatus;
 
 
+            if ((ageCategory == "Adult" || ageCategory == "Senior") && hasID)
+            {
+                if (copletedOrientation)
+                {
+                    readinessStatus = "Ready";
+                }
+                else
+                {
+                    readinessStatus = "Conditionally Ready";
+                }
+            }
+            else
+            {
+                readinessStatus = "Not Ready";
+            }
+
+            Console.WriteLine("\nReadiness Status: " + readinessStatus + "\n");
+
+
+            Console.WriteLine("Select a Guidance Option:");
+            Console.WriteLine("1: Academic Planning");
+            Console.WriteLine("2: Personal Planning");
+            Console.WriteLine("3: Career Planning");
+            Console.Write("Enter Choice: ");
+
+            string choice = Console.ReadLine();
+
+            Console.WriteLine("\nGuidance");
+
+            switch (choice)
+            {
+                case "1":
+                    Console.WriteLine("Schedule a metting with guidance counsler to plan classes.");
+                    break;
+
+                case "2": 
+                    Console.WriteLine("Create a planner and manage time.");
+                    break;
+
+                case"3":
+                    Console.WriteLine("Explore all career options and interships.");
+                    break;
+
+                default:
+                    Console.WriteLine("Invalid Option. Please try again.");
+                    break;
+            }
+           
+            
 
 
         }
